@@ -38,7 +38,7 @@ flowchart LR
 - **Timing:** schedule after the close calendar step that freezes journals, and again after final close.
 
 ## After every load
-Run a reconciliation by account x level x period between the Workday trial balance and the Adaptive actuals. The script `load_validation.py` in [adaptive-planning-toolkit](https://github.com/krishnafitech/adaptive-planning-toolkit) does this and lists unmapped GL rows.
+Run a reconciliation by account x level x period between the Workday trial balance and the Adaptive actuals. The script `load_validation.py` in adaptive-planning-toolkit does this and lists unmapped GL rows.
 
 ## Common causes of breaks
 | Symptom | Likely cause |
